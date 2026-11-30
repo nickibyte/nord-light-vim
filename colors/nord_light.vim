@@ -11,7 +11,7 @@ if version > 580
   endif
 endif
 
-let g:colors_name = "nord-light"
+let g:colors_name = "nord_light"
 let s:nord_vim_version="0.19.0"
 set background=light
 
