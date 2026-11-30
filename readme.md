@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://www.nordtheme.com/ports/vim" target="_blank">
+    <picture>
+      <source srcset="https://raw.githubusercontent.com/nordtheme/web/main/assets/images/ports/vim/repository-hero.svg?sanitize=true" width="100%" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+      <img src="https://raw.githubusercontent.com/nordtheme/web/main/assets/images/ports/vim/repository-hero.svg?sanitize=true" width="100%" />
+    </picture>
+  </a>
+</p>
+
 <p align="center">This is a light version of the arctic, north-bluish clean and elegant <a href="https://www.vim.org">Vim</a> color theme based on the <a href="https://www.nordtheme.com">Nord</a> color palette.</p>
 <p align="center">I have simply taken the color-changes made by Luca Montechiesi at <a href="https://github.com/lumontec/nord-vim-light">lumontec/nord-vim-light</a> and applied them to a current version of the Nord theme, since his version did not include a colorscheme for lightline.</p>
 
