@@ -1,39 +1,5 @@
-<p align="center">
-  <a href="https://www.nordtheme.com/ports/vim" target="_blank">
-    <picture>
-      <source srcset="https://raw.githubusercontent.com/nordtheme/web/main/assets/images/ports/vim/repository-hero.svg?sanitize=true" width="100%" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-      <img src="https://raw.githubusercontent.com/nordtheme/web/main/assets/images/ports/vim/repository-hero.svg?sanitize=true" width="100%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/nordtheme/vim/releases/latest" target="_blank">
-    <img src="https://img.shields.io/github/release/nordtheme/vim.svg?style=flat-square&label=Release&logo=github&logoColor=eceff4&colorA=4c566a&colorB=88c0d0"/>
-  </a>
-  <a href="https://www.nordtheme.com/docs/ports/vim" target="_blank">
-    <img src="https://img.shields.io/github/release/nordtheme/vim.svg?style=flat-square&label=Docs&colorA=4c566a&colorB=88c0d0&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI%2BCiAgICA8cGF0aCBmaWxsPSIjZDhkZWU5IiBkPSJNMTMuNzQ2IDIuODEzYS42Ny42NyAwIDAgMC0uNTU5LS4xMzNMOCAzLjg0OGwtNS4xODgtMS4xOGEuNjY5LjY2OSAwIDAgMC0uNTcuMTMzLjY3Ny42NzcgMCAwIDAtLjI0Mi41MzF2OC4xMzNjLS4wMDguMzIuMjEuNTk4LjUyLjY2OGw1LjMzMiAxLjE5OWguMjk2bDUuMzMyLTEuMmEuNjY4LjY2OCAwIDAgMCAuNTItLjY2N1YzLjMzMmEuNjU5LjY1OSAwIDAgMC0uMjU0LS41MnpNMy4zMzIgNC4xNjhsNCAuODk4djYuNzY2bC00LS44OTh6bTkuMzM2IDYuNzY2bC00IC44OThWNS4wNjZsNC0uODk4em0wIDAiLz4KPC9zdmc%2BCg%3D%3D"/>
-  </a>
-  <a href="https://github.com/nordtheme/vim/blob/main/changelog.md#050" target="_blank">
-    <img src="https://img.shields.io/github/release/nordtheme/vim.svg?style=flat-square&label=Changelog&logo=github&logoColor=eceff4&colorA=4c566a&colorB=88c0d0"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/svengreb/styleguide-javascript/releases/latest" target="_blank">
-    <img src="https://img.shields.io/github/release/svengreb/styleguide-javascript.svg?style=flat-square&label=JavaScript%20Style%20Guide&logoColor=eceff4&colorA=4c566a&colorB=88c0d0&logo=javascript"/>
-  </a>
-  <a href="https://github.com/svengreb/styleguide-markdown/releases/latest" target="_blank">
-    <img src="https://img.shields.io/github/release/svengreb/styleguide-markdown.svg?style=flat-square&label=Markdown%20Style%20Guide&colorA=4c566a&colorB=88c0d0&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzOSIgaGVpZ2h0PSIzOSIgdmlld0JveD0iMCAwIDM5IDM5Ij48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiNEOERFRTkiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBkPSJNMS41IDEuNWgzNnYzNmgtMzZ6Ii8%2BPHBhdGggZmlsbD0iI0Q4REVFOSIgZD0iTTIwLjY4MyAyNS42NTVsNS44NzItMTMuNDhoLjU2Nmw1Ljg3MyAxMy40OGgtMS45OTZsLTQuMTU5LTEwLjA1Ni00LjE2MSAxMC4wNTZoLTEuOTk1em0tMi42OTYgMGwtMTMuNDgtNS44NzJ2LS41NjZsMTMuNDgtNS44NzJ2MS45OTVMNy45MzEgMTkuNWwxMC4wNTYgNC4xNnoiLz48L3N2Zz4%3D"/>
-  </a>
-  <a href="https://github.com/svengreb/styleguide-git/releases/latest" target="_blank">
-    <img src="https://img.shields.io/github/release/svengreb/styleguide-git.svg?style=flat-square&label=Git%20Style%20Guide&logoColor=eceff4&colorA=4c566a&colorB=88c0d0&logo=git"/>
-  </a>
-</p>
-
-<p align="center">An arctic, north-bluish clean and elegant <a href="https://www.vim.org">Vim</a> color theme.</p>
-
-<p align="center">Designed for a fluent and clear workflow based on the <a href="https://www.nordtheme.com">Nord</a> color palette.</p>
+<p align="center">This is a light version of the arctic, north-bluish clean and elegant <a href="https://www.vim.org">Vim</a> color theme based on the <a href="https://www.nordtheme.com">Nord</a> color palette.</p>
+<p align="center">I have simply taken the color-changes made by Luca Montechiesi at <a href="https://github.com/lumontec/nord-vim-light">lumontec/nord-vim-light</a> and applied them to a current version of the Nord theme, since his version did not include a colorscheme for lightline.</p>
 
 <p align="center">
   <a href="https://www.nordtheme.com/ports/vim" target="_blank">
@@ -55,11 +21,11 @@ Learn about the [installation and activation][20], how to [configure][18] and [c
 
 Thanks to existing plugin/_runtimepath_ managers for Vim, Nord Vim can be installed for all platforms and the various variants/forks of Vim in a uniform way within a few lines of codes. The recommended manager is [vim-plug][2], but any other manager like [pathogen][3] or [Vundle][3] can also be used.
 
-To automatically download and activate Nord Vim, follow the install instructions for [vim-plug][2] and
+To automatically download and activate Nord Light Vim, follow the install instructions for [vim-plug][2] and
 
-1. add `Plug 'nordtheme/vim'` to your [`vimrc`][28] within _vim-plug_'s plugin loading function
+1. add `Plug 'nickibyte/nord-light-vim'` to your [`vimrc`][28] within _vim-plug_'s plugin loading function
 2. run the `:PlugInstall` command in Vim
-3. activate the theme by adding `colorscheme nord` to the [vimrc][28] or change it on-the-fly by running `:colorscheme nord`
+3. activate the theme by adding `colorscheme nord-light` to the [vimrc][28] or change it on-the-fly by running `:colorscheme nord-light`
 
 <p align="center">
   <picture>
@@ -68,29 +34,6 @@ To automatically download and activate Nord Vim, follow the install instructions
 </p>
 
 See the Nord Vim's documentation for [more installation options][20] and how to [set it up manually][21].
-
-## Features
-
-<p align="center">
-  <strong>A unified UI and editor syntax element design provides a clutter-free and fluidly merging appearance.</strong><br />
-  <picture>
-    <img src="https://raw.githubusercontent.com/nordtheme/web/main/assets/images/ports/vim/overview-go-nerdtree.png"/>
-  </picture>
-</p>
-
-<p align="center">
-  <strong>Small details with unobtrusive styles for popular and common code editor features like search result marker and brace matching — designed to get out of your way with a visually attractive appearance.</strong><br />
-  <picture>
-    <img src="https://raw.githubusercontent.com/nordtheme/web/main/assets/images/ports/vim/editor-search-highlighting.png"/>
-  </picture>
-</p>
-
-<p align="center">
-  <strong>Support for a wide range of programming languages — from bundled plugins up to many popular syntax and UI third-party plugins.</strong><br />
-  <picture>
-    <img src="https://raw.githubusercontent.com/nordtheme/web/main/assets/images/ports/vim/syntax-javascript-react-hook.png"/>
-  </picture>
-</p>
 
 ## Contributing
 
