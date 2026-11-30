@@ -34,7 +34,7 @@ To automatically download and activate Nord Light Vim, follow the install instru
 
 1. add `Plug 'nickibyte/nord-light-vim'` to your [`vimrc`][28] within _vim-plug_'s plugin loading function
 2. run the `:PlugInstall` command in Vim
-3. activate the theme by adding `colorscheme nord-light` to the [vimrc][28] or change it on-the-fly by running `:colorscheme nord-light`
+3. activate the theme by adding `colorscheme nord_light` to the [vimrc][28] or change it on-the-fly by running `:colorscheme nord_light`
 
 <p align="center">
   <picture>
